@@ -1,0 +1,21 @@
+A. number of nonzero c(a,b) found with b <= bound (7-smooth b only, search bound 4*10^6)
+   cone          10000   100000   300000  1000000  2000000  3000000  4000000  largest b  ratios  max|c|  primes  8|b except (1,2)
+   b/a < 6          10       11       11       11       11       11       11      10240       5       1  [2, 3, 5]  True
+   b/a < 7          63      101      119      133      137      139      139    2457600      14       1  [2, 3, 5]  True
+   b/a < 15/2       93      147      167      185      189      193      193    2764800      17       1  [2, 3, 5]  True
+   b/a < 8         112      199      237      271      281      288      289    3936600      23       1  [2, 3, 5]  True
+B. Soriano's closed form == the 11-term restriction of Theorem 1: 1142226 cases (0 <= N < 6t; all t <= 400 and t = 1700, 1707, ..., 2100) [2.6s]
+C. formula (coefficients with b/a <= 8) == exact solver: M(90,512)=363, M(64,512)=341, M(65,512)=342, M(128,512)=384, M(200,512)=455
+   formula (193 coefficients) == exact solver in all 39570 cases with 2N < 15t, N <= 300 [4.6s]
+   formula (193 coefficients) == published values M(4096,27000)=18609, M(4096,26999)=18608, M(100000,749999)=505674
+D. 1 + sum c(a,b) (1/b - lambda/a)_+ over the coefficients found (exact only if the
+   list in the cone b/a < 1/lambda is complete):
+   lambda = 1/3: 5/6 = 0.833333333   (1 terms, largest b 2)
+   lambda = 1/4: 3/4 = 0.750000000   (1 terms, largest b 2)
+   lambda = 1/5: 29/40 = 0.725000000   (2 terms, largest b 8)
+   lambda = 1/6: 80873/115200 = 0.702022569   (11 terms, largest b 10240)
+   lambda = 1/7: 9501381191/13934592000 = 0.681855715   (139 terms, largest b 2457600)
+   exact solver: M(100,700)/700 = 0.681429
+   exact solver: M(200,1400)/1400 = 0.682143
+   exact solver: M(300,2100)/2100 = 0.681905
+ALL CHECKS PASSED [4.6s]

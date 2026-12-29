@@ -1,0 +1,7 @@
+  ... b=500, exceptions so far 0, 0s
+  ... b=1500, exceptions so far 0, 1s
+  ... b=2500, exceptions so far 0, 4s
+  ... b=3500, exceptions so far 0, 8s
+  ... b=4500, exceptions so far 0, 21s
+  ... b=5500, exceptions so far 0, 32s
+cone b/a <= 12/1, 2 <= b <= 6000, 8 does not divide b: 5249 values of b tested, exceptions 0, largest component 287, 67.1s

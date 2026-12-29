@@ -1,0 +1,17 @@
+  ... N=32, 0s
+  ... N=64, 0s
+  ... N=96, 0s
+  ... N=128, 1s
+  ... N=160, 2s
+  ... N=192, 8s
+  ... N=224, 31s
+  ... N=256, 114s
+exact table M(t,N) for 1 <= t <= 258, 0 <= N <= 256 [113.8s]
+wrote ctable_256.txt: 83 nonzero coefficients, max |c| = 2
+(1) identity of Theorem 1 with this table: 33153 cases (0 <= N <= 256, 1 <= t <= N+1)
+(2) a <= b/2, |c(a,b)| <= 2^omega(gcd(a,b)), sum_a c(a,b) = -[b=2]: hold for b <= 256
+(3) Conjecture A (J_t(b) = 1 for odd b; = [2t > b] for b = 2,4,6 mod 8): no exception in 28672 pairs 1 <= t <= b <= 256; every nonzero c(a,b) except c(1,2) has 8 | b
+(4) M(2,N) = ceil(N/2) + ceil(floor(log2 N)/2) for 1 <= N <= 256; c(1,b) = -[b = 2^k, k odd] for b <= 256
+(5) M(3,N) = ceil(N/2) + ceil((floor(log2 N) + 1)/2) for 2 <= N <= 256
+(6) equal to the literal tree coefficients for b <= 32 (9 nonzero)
+ALL CHECKS PASSED [114.2s]

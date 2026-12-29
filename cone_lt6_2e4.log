@@ -1,0 +1,12 @@
+cone b/a < 6/1, b <= 20000, only b with all prime factors <= 5: 211 values of b, largest component 84, nonzero D 378, nonzero c 11, 0.1s
+1 2 -1
+2 8 1
+6 32 -1
+8 40 -1
+24 128 1
+30 160 1
+90 512 -1
+120 640 -1
+360 2048 1
+450 2560 1
+1800 10240 -1
